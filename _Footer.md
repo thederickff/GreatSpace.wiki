@@ -1,0 +1,1 @@
+© 2017 Greatspace, Game | [Twitter](https://twitter.com/D_sudden_Rick)
